@@ -1,0 +1,1869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heritage Roofing Company Passaic NJ | Expert Roofing Contractors</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #1a2340;
+    --charcoal: #2c3347;
+    --brick: #b34a2a;
+    --brick-dark: #8f3a1e;
+    --gold: #c89b3c;
+    --gold-light: #e8b84b;
+    --cream: #f8f5f0;
+    --white: #ffffff;
+    --gray-light: #f0ede8;
+    --gray-mid: #c8c2b8;
+    --gray-dark: #6b6460;
+    --text-dark: #1a1614;
+    --text-body: #3d3835;
+    --shadow: 0 4px 24px rgba(0,0,0,0.12);
+    --shadow-lg: 0 8px 48px rgba(0,0,0,0.18);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-body);
+    background: var(--cream);
+    overflow-x: hidden;
+  }
+
+  /* ===== HEADER / NAV ===== */
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: var(--navy);
+    box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+    height: 72px;
+    display: flex;
+    align-items: center;
+  }
+
+  .nav-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+  }
+
+  .nav-logo-icon {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo-emblem {
+    width: 42px;
+    height: 42px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    clip-path: polygon(50% 0%, 100% 30%, 100% 100%, 0% 100%, 0% 30%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .logo-emblem::after {
+    content: '▲';
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 900;
+    margin-top: -6px;
+  }
+
+  .logo-text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .logo-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(14px, 2vw, 18px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+  }
+
+  .logo-sub {
+    font-size: 10px;
+    font-weight: 500;
+    color: var(--gold);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: #c8cad4;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: color 0.2s, background 0.2s;
+  }
+
+  .nav-links a:hover {
+    color: var(--white);
+    background: rgba(255,255,255,0.08);
+  }
+
+  .nav-cta {
+    background: linear-gradient(135deg, var(--brick), var(--brick-dark)) !important;
+    color: var(--white) !important;
+    border-radius: 8px !important;
+    padding: 10px 18px !important;
+  }
+
+  .nav-cta:hover {
+    background: linear-gradient(135deg, var(--brick-dark), #721e0a) !important;
+    transform: translateY(-1px);
+  }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: var(--white);
+    border-radius: 2px;
+    transition: all 0.3s;
+  }
+
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: var(--charcoal);
+    padding: 16px 0;
+    z-index: 999;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  }
+
+  .mobile-menu.open {
+    display: block;
+  }
+
+  .mobile-menu a {
+    display: block;
+    color: #c8cad4;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 14px 28px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    transition: color 0.2s, background 0.2s;
+  }
+
+  .mobile-menu a:hover {
+    color: var(--white);
+    background: rgba(255,255,255,0.06);
+  }
+
+  .mobile-menu a:last-child {
+    border-bottom: none;
+    color: var(--gold);
+  }
+
+  /* ===== HERO ===== */
+  #hero {
+    margin-top: 72px;
+    min-height: calc(100vh - 72px);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: var(--navy);
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(135deg, rgba(26,35,64,0.97) 0%, rgba(44,51,71,0.85) 40%, rgba(179,74,42,0.3) 100%),
+      repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 40px,
+        rgba(200,155,60,0.04) 40px,
+        rgba(200,155,60,0.04) 80px
+      );
+  }
+
+  .hero-pattern {
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 50%, rgba(200,155,60,0.12) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(179,74,42,0.15) 0%, transparent 40%),
+      radial-gradient(circle at 60% 80%, rgba(200,155,60,0.08) 0%, transparent 40%);
+  }
+
+  .roof-silhouette {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 200px;
+    background: linear-gradient(to top, rgba(26,35,64,0.6), transparent);
+    clip-path: polygon(0% 100%, 0% 60%, 15% 30%, 30% 50%, 45% 10%, 55% 10%, 70% 50%, 85% 30%, 100% 60%, 100% 100%);
+    background: rgba(0,0,0,0.25);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 60px 24px;
+    max-width: 860px;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(200,155,60,0.15);
+    border: 1px solid rgba(200,155,60,0.4);
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    border-radius: 100px;
+    margin-bottom: 28px;
+  }
+
+  .hero-badge::before {
+    content: '★';
+    color: var(--gold-light);
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 7vw, 80px);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.05;
+    text-shadow: 0 4px 24px rgba(0,0,0,0.5);
+    margin-bottom: 8px;
+  }
+
+  .hero-title span {
+    color: var(--gold-light);
+    display: block;
+  }
+
+  .hero-subtitle {
+    font-size: clamp(16px, 2.5vw, 22px);
+    color: rgba(255,255,255,0.82);
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 48px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, var(--brick), var(--brick-dark));
+    color: var(--white);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 16px 36px;
+    border-radius: 10px;
+    min-height: 54px;
+    box-shadow: 0 4px 20px rgba(179,74,42,0.4);
+    transition: all 0.25s;
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(179,74,42,0.55);
+    background: linear-gradient(135deg, #c55530, var(--brick));
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.1);
+    border: 2px solid rgba(255,255,255,0.35);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 14px 32px;
+    border-radius: 10px;
+    min-height: 54px;
+    backdrop-filter: blur(6px);
+    transition: all 0.25s;
+  }
+
+  .btn-secondary:hover {
+    background: rgba(255,255,255,0.18);
+    border-color: rgba(255,255,255,0.6);
+    transform: translateY(-2px);
+  }
+
+  .hero-stats {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    padding: 32px 24px;
+    margin-top: 0;
+    flex-wrap: wrap;
+  }
+
+  .stat-item {
+    text-align: center;
+  }
+
+  .stat-number {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 900;
+    color: var(--gold-light);
+    text-shadow: 0 2px 12px rgba(0,0,0,0.4);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.65);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: 4px;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+  }
+
+  /* ===== SECTION BASICS ===== */
+  .section-label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--brick);
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4.5vw, 48px);
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+
+  .section-desc {
+    font-size: clamp(15px, 2vw, 17px);
+    color: var(--gray-dark);
+    line-height: 1.7;
+    max-width: 600px;
+  }
+
+  /* ===== ABOUT ===== */
+  #about {
+    padding: 100px 24px;
+    background: var(--white);
+  }
+
+  .about-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .about-visual {
+    position: relative;
+  }
+
+  .about-card-bg {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--charcoal) 100%);
+    border-radius: 20px;
+    padding: 60px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-card-bg::before {
+    content: '';
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    width: 180px;
+    height: 180px;
+    background: rgba(200,155,60,0.12);
+    border-radius: 50%;
+  }
+
+  .about-card-bg::after {
+    content: '';
+    position: absolute;
+    bottom: -30px;
+    left: -30px;
+    width: 130px;
+    height: 130px;
+    background: rgba(179,74,42,0.12);
+    border-radius: 50%;
+  }
+
+  .about-card-roof {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+  }
+
+  .roof-icon-large {
+    width: 100px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    clip-path: polygon(50% 0%, 100% 40%, 100% 100%, 0% 100%, 0% 40%);
+    margin: 0 auto 24px;
+    position: relative;
+  }
+
+  .roof-icon-large::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 24px;
+    height: 40px;
+    background: var(--navy);
+    border-radius: 4px 4px 0 0;
+  }
+
+  .about-card-stat {
+    font-family: 'Playfair Display', serif;
+    font-size: 56px;
+    font-weight: 900;
+    color: var(--gold-light);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .about-card-label {
+    font-size: 14px;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .about-divider {
+    width: 60px;
+    height: 2px;
+    background: var(--gold);
+    margin: 24px auto;
+    opacity: 0.5;
+  }
+
+  .about-content .section-desc {
+    margin-bottom: 24px;
+  }
+
+  .about-features {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 28px 0;
+  }
+
+  .about-features li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-body);
+  }
+
+  .check-icon {
+    width: 22px;
+    height: 22px;
+    background: linear-gradient(135deg, var(--brick), var(--brick-dark));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 11px;
+    flex-shrink: 0;
+  }
+
+  .stars-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 28px;
+    padding: 20px 24px;
+    background: var(--gray-light);
+    border-radius: 12px;
+    border-left: 4px solid var(--gold);
+  }
+
+  .stars {
+    display: flex;
+    gap: 3px;
+  }
+
+  .star {
+    color: var(--gold);
+    font-size: 20px;
+  }
+
+  .stars-text {
+    font-size: 14px;
+    color: var(--gray-dark);
+    font-weight: 500;
+  }
+
+  .stars-text strong {
+    color: var(--text-dark);
+  }
+
+  /* ===== SERVICES ===== */
+  #services {
+    padding: 100px 24px;
+    background: var(--gray-light);
+    position: relative;
+    overflow: hidden;
+  }
+
+  #services::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--navy), var(--brick), var(--gold));
+  }
+
+  .services-header {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 64px;
+  }
+
+  .services-header .section-desc {
+    margin: 0 auto;
+  }
+
+  .services-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .service-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 40px 32px;
+    box-shadow: var(--shadow);
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 3px solid transparent;
+  }
+
+  .service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-bottom-color: var(--brick);
+  }
+
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--navy), var(--brick));
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .service-card:hover::before {
+    opacity: 1;
+  }
+
+  .service-icon-wrap {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, var(--navy), var(--charcoal));
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+  }
+
+  .service-icon {
+    font-size: 28px;
+    line-height: 1;
+  }
+
+  .service-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 12px;
+    line-height: 1.2;
+  }
+
+  .service-desc {
+    font-size: 14px;
+    color: var(--gray-dark);
+    line-height: 1.7;
+  }
+
+  .service-tag {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--brick);
+    border: 1px solid rgba(179,74,42,0.25);
+    padding: 4px 12px;
+    border-radius: 100px;
+  }
+
+  /* ===== GALLERY ===== */
+  #gallery {
+    padding: 100px 24px;
+    background: var(--navy);
+    position: relative;
+  }
+
+  .gallery-header {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 60px;
+  }
+
+  .gallery-header .section-label {
+    color: var(--gold-light);
+  }
+
+  .gallery-header .section-title {
+    color: var(--white);
+  }
+
+  .gallery-header .section-desc {
+    color: rgba(255,255,255,0.65);
+    margin: 0 auto;
+  }
+
+  .gallery-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .gallery-item {
+    background: var(--charcoal);
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: all 0.3s;
+  }
+
+  .gallery-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+    border-color: rgba(200,155,60,0.3);
+  }
+
+  .gallery-placeholder {
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 32px;
+  }
+
+  .gallery-roof-shape {
+    width: 80px;
+    height: 60px;
+    position: relative;
+  }
+
+  .gallery-roof-shape::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 32px;
+    background: rgba(200,155,60,0.3);
+    border-radius: 4px;
+  }
+
+  .gallery-roof-shape::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 48px solid transparent;
+    border-right: 48px solid transparent;
+    border-bottom: 36px solid rgba(200,155,60,0.4);
+  }
+
+  .gallery-placeholder-label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.5;
+  }
+
+  .gallery-caption {
+    padding: 16px 20px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .gallery-caption h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 4px;
+  }
+
+  .gallery-caption p {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+  }
+
+  /* ===== HOURS ===== */
+  #hours {
+    padding: 100px 24px;
+    background: var(--white);
+  }
+
+  .hours-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 72px;
+    align-items: start;
+  }
+
+  .hours-content .section-desc {
+    margin-bottom: 0;
+  }
+
+  .hours-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .hours-highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    background: var(--gray-light);
+    border-radius: 10px;
+  }
+
+  .hi-dot {
+    width: 12px;
+    height: 12px;
+    background: var(--brick);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .hi-dot.green {
+    background: #3aad6b;
+  }
+
+  .hi-text {
+    font-size: 14px;
+    color: var(--text-body);
+    font-weight: 500;
+    line-height: 1.4;
+  }
+
+  .hours-table-wrap {
+    background: var(--navy);
+    border-radius: 20px;
+    padding: 40px 36px;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .hours-table-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 28px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+  }
+
+  .hours-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+  }
+
+  .hours-row:last-child {
+    border-bottom: none;
+  }
+
+  .hours-day {
+    font-size: 14px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.75);
+  }
+
+  .hours-time {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--gold-light);
+  }
+
+  .hours-time.closed {
+    color: rgba(255,255,255,0.35);
+    font-weight: 400;
+  }
+
+  .today-badge {
+    font-size: 10px;
+    background: rgba(58,173,107,0.2);
+    color: #5dd893;
+    border: 1px solid rgba(58,173,107,0.35);
+    padding: 2px 8px;
+    border-radius: 100px;
+    margin-left: 8px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  /* ===== CONTACT ===== */
+  #contact {
+    padding: 100px 24px;
+    background: linear-gradient(135deg, var(--navy) 0%, var(--charcoal) 100%);
+    position: relative;
+    overflow: hidden;
+  }
+
+  #contact::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 30% 50%, rgba(200,155,60,0.08) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 30%, rgba(179,74,42,0.08) 0%, transparent 50%);
+  }
+
+  .contact-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .contact-header {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  .contact-header .section-label {
+    color: var(--gold-light);
+  }
+
+  .contact-header .section-title {
+    color: var(--white);
+    max-width: 500px;
+    margin: 0 auto 16px;
+  }
+
+  .contact-header .section-desc {
+    color: rgba(255,255,255,0.65);
+    margin: 0 auto;
+  }
+
+  .contact-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-bottom: 48px;
+  }
+
+  .contact-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 40px 32px;
+    text-align: center;
+    transition: all 0.3s;
+    backdrop-filter: blur(6px);
+  }
+
+  .contact-card:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(200,155,60,0.35);
+    transform: translateY(-4px);
+  }
+
+  .contact-card-icon {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, rgba(200,155,60,0.2), rgba(200,155,60,0.08));
+    border: 1px solid rgba(200,155,60,0.3);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 28px;
+  }
+
+  .contact-card-title {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 10px;
+  }
+
+  .contact-card-info {
+    font-size: 15px;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .btn-contact-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: linear-gradient(135deg, var(--brick), var(--brick-dark));
+    color: var(--white);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 14px 28px;
+    border-radius: 10px;
+    min-height: 48px;
+    width: 100%;
+    box-shadow: 0 4px 16px rgba(179,74,42,0.35);
+    transition: all 0.25s;
+  }
+
+  .btn-contact-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(179,74,42,0.5);
+  }
+
+  .btn-contact-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: transparent;
+    border: 2px solid rgba(255,255,255,0.3);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 28px;
+    border-radius: 10px;
+    min-height: 48px;
+    width: 100%;
+    transition: all 0.25s;
+  }
+
+  .btn-contact-secondary:hover {
+    border-color: rgba(255,255,255,0.6);
+    background: rgba(255,255,255,0.07);
+    transform: translateY(-2px);
+  }
+
+  .contact-trust {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+    padding-top: 48px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255,255,255,0.7);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .trust-icon {
+    font-size: 20px;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: #0e1420;
+    padding: 64px 24px 0;
+  }
+
+  .footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .footer-brand .nav-logo {
+    margin-bottom: 20px;
+    display: inline-flex;
+  }
+
+  .footer-tagline {
+    font-size: 14px;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.7;
+    margin-bottom: 24px;
+    max-width: 280px;
+  }
+
+  .footer-social {
+    display: flex;
+    gap: 10px;
+  }
+
+  .social-btn {
+    width: 38px;
+    height: 38px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.2s;
+  }
+
+  .social-btn:hover {
+    background: var(--brick);
+    color: var(--white);
+  }
+
+  .footer-col-title {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 20px;
+  }
+
+  .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-links a {
+    color: rgba(255,255,255,0.55);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+    display: inline-block;
+  }
+
+  .footer-links a:hover {
+    color: var(--gold-light);
+  }
+
+  .footer-contact-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 14px;
+    align-items: flex-start;
+  }
+
+  .fci-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    width: 56px;
+    flex-shrink: 0;
+    padding-top: 2px;
+  }
+
+  .fci-value {
+    font-size: 14px;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.5;
+  }
+
+  .fci-value a {
+    color: rgba(255,255,255,0.65);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .fci-value a:hover {
+    color: var(--gold-light);
+  }
+
+  .footer-bottom {
+    padding: 24px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .footer-copy {
+    font-size: 13px;
+    color: rgba(255,255,255,0.35);
+  }
+
+  .footer-copy span {
+    color: var(--gold);
+  }
+
+  .footer-legal {
+    display: flex;
+    gap: 20px;
+  }
+
+  .footer-legal a {
+    font-size: 12px;
+    color: rgba(255,255,255,0.35);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-legal a:hover {
+    color: rgba(255,255,255,0.65);
+  }
+
+  /* ===== DIVIDER ===== */
+  .section-divider {
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--brick), var(--gold));
+    border-radius: 2px;
+    margin-bottom: 24px;
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 1024px) {
+    .services-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .gallery-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .contact-cards {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .footer-top {
+      grid-template-columns: 1fr 1fr;
+    }
+    .footer-brand {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .nav-links {
+      display: none;
+    }
+    .hamburger {
+      display: flex;
+    }
+
+    #hero {
+      min-height: 90vh;
+    }
+
+    .hero-stats {
+      gap: 28px;
+    }
+
+    .about-inner {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .about-visual {
+      order: -1;
+    }
+
+    .about-features {
+      grid-template-columns: 1fr;
+    }
+
+    .services-grid {
+      grid-template-columns: 1fr;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .gallery-grid {
+      grid-template-columns: 1fr;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .hours-inner {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .contact-cards {
+      grid-template-columns: 1fr;
+      max-width: 420px;
+      margin: 0 auto 48px;
+    }
+
+    .contact-trust {
+      gap: 24px;
+    }
+
+    .footer-top {
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+
+    .footer-brand {
+      grid-column: auto;
+    }
+
+    .footer-bottom {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .hero-buttons {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .btn-primary, .btn-secondary {
+      width: 100%;
+      max-width: 320px;
+      justify-content: center;
+    }
+  }
+
+  @media (max-width: 480px) {
+    header {
+      height: 64px;
+    }
+
+    #hero {
+      margin-top: 64px;
+    }
+
+    .mobile-menu {
+      top: 64px;
+    }
+
+    .about-card-bg {
+      padding: 40px 28px;
+    }
+
+    .hours-table-wrap {
+      padding: 28px 24px;
+    }
+
+    .footer-top {
+      padding-bottom: 36px;
+    }
+
+    #about, #services, #gallery, #hours, #contact {
+      padding: 72px 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="nav-container">
+    <a href="#hero" class="nav-logo" onclick="document.getElementById('hero').scrollIntoView({behavior:'smooth'}); return false;">
+      <div class="nav-logo-icon">
+        <div class="logo-emblem"></div>
+        <div class="logo-text">
+          <span class="logo-name">Heritage Roofing</span>
+          <span class="logo-sub">Passaic, NJ &mdash; Est. Excellence</span>
+        </div>
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#about" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'}); return false;">About</a></li>
+      <li><a href="#services" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'}); return false;">Services</a></li>
+      <li><a href="#gallery" onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'}); return false;">Gallery</a></li>
+      <li><a href="#hours" onclick="document.getElementById('hours').scrollIntoView({behavior:'smooth'}); return false;">Hours</a></li>
+      <li><a href="#contact" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'}); return false;">Contact</a></li>
+      <li><a href="tel:+15513608727" class="nav-cta">Call Now</a></li>
+    </ul>
+
+    <button class="hamburger" type="button" aria-label="Toggle menu" onclick="document.getElementById('mobileMenu').classList.toggle('open');">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'}); document.getElementById('mobileMenu').classList.remove('open'); return false;">About</a>
+  <a href="#services" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'}); document.getElementById('mobileMenu').classList.remove('open'); return false;">Services</a>
+  <a href="#gallery" onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'}); document.getElementById('mobileMenu').classList.remove('open'); return false;">Gallery</a>
+  <a href="#hours" onclick="document.getElementById('hours').scrollIntoView({behavior:'smooth'}); document.getElementById('mobileMenu').classList.remove('open'); return false;">Hours</a>
+  <a href="#contact" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'}); document.getElementById('mobileMenu').classList.remove('open'); return false;">Contact</a>
+  <a href="tel:+15513608727">&#9742; Call Now: (551) 360-8727</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="roof-silhouette"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">5-Star Rated Roofing Contractor</div>
+    <h1 class="hero-title">
+      Trusted Roofing<span>Built to Last.</span>
+    </h1>
+    <p class="hero-subtitle">Heritage Roofing Company delivers expert craftsmanship, premium materials, and dependable service for every roof — from repairs to full replacements.</p>
+    <div class="hero-buttons">
+      <a href="tel:+15513608727" class="btn-primary">&#9742; Call Now: (551) 360-8727</a>
+      <a href="#services" class="btn-secondary" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'}); return false;">View Our Services</a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat-item">
+      <div class="stat-number">5★</div>
+      <div class="stat-label">Perfect Rating</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">100%</div>
+      <div class="stat-label">Customer Satisfaction</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">Free</div>
+      <div class="stat-label">Estimates Available</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">24/7</div>
+      <div class="stat-label">Emergency Response</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="about-inner">
+
+    <div class="about-visual">
+      <div class="about-card-bg">
+        <div class="about-card-roof">
+          <div class="roof-icon-large"></div>
+          <div class="about-card-stat">5.0</div>
+          <div class="about-card-label">Perfect Review Score</div>
+          <div class="about-divider"></div>
+          <div class="about-card-label" style="color:rgba(255,255,255,0.85); font-size:15px; letter-spacing:0.03em; line-height:1.5; text-transform:none; font-weight:500;">
+            Every project completed<br>with pride and precision.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-content">
+      <span class="section-label">About Our Company</span>
+      <div class="section-divider"></div>
+      <h2 class="section-title">Heritage Roofing Company Passaic NJ</h2>
+      <p class="section-desc">
+        At Heritage Roofing Company, we believe a roof is more than just a structure — it's the shield that protects everything you value most. Serving Passaic, NJ and the greater Bridgeport, CT area, our team of licensed and experienced roofing contractors brings unparalleled skill and care to every project we undertake.
+      </p>
+      <p class="section-desc" style="margin-top:16px;">
+        From minor leak repairs to complete roof replacements, we approach every job with the same commitment: high-quality materials, meticulous workmanship, and honest, transparent pricing. Our 5-star reputation reflects the trust our customers place in us.
+      </p>
+
+      <ul class="about-features">
+        <li><div class="check-icon">✓</div> Licensed &amp; Insured</li>
+        <li><div class="check-icon">✓</div> Free Estimates</li>
+        <li><div class="check-icon">✓</div> Premium Materials</li>
+        <li><div class="check-icon">✓</div> 5-Star Service</li>
+        <li><div class="check-icon">✓</div> Emergency Repairs</li>
+        <li><div class="check-icon">✓</div> Satisfaction Guaranteed</li>
+      </ul>
+
+      <div class="stars-row">
+        <div class="stars">
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="star">★</span>
+        </div>
+        <div class="stars-text"><strong>5.0 / 5.0</strong> &mdash; Rated perfect by our valued customers</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+  <div class="services-header">
+    <span class="section-label">What We Offer</span>
+    <div class="section-divider" style="margin:0 auto 16px;"></div>
+    <h2 class="section-title">Our Roofing Services</h2>
+    <p class="section-desc">Complete roofing solutions for residential and commercial properties — delivered with expert precision and lasting quality.</p>
+  </div>
+
+  <div class="services-grid">
+
+    <div class="service-card">
+      <div class="service-icon-wrap">
+        <div class="service-icon">🏠</div>
+      </div>
+      <h3 class="service-name">Roof Installation</h3>
+      <p class="service-desc">New roof installations for residential and commercial properties. We work with all major roofing materials including asphalt shingles, metal roofing, and flat roofing systems — installed to last for decades.</p>
+      <span class="service-tag">New Construction &amp; Replacement</span>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon-wrap">
+        <div class="service-icon">🔧</div>
+      </div>
+      <h3 class="service-name">Roof Repair</h3>
+      <p class="service-desc">Fast, reliable roof repair services for leaks, storm damage, missing shingles, and structural issues. We diagnose the root cause and deliver lasting solutions — not temporary fixes.</p>
+      <span class="service-tag">All Repair Types</span>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon-wrap">
+        <div class="service-icon">🔍</div>
+      </div>
+      <h3 class="service-name">Roof Inspection</h3>
+      <p class="service-desc">Thorough roof inspections to identify damage, vulnerabilities, and maintenance needs. Essential for home buyers, sellers, or after severe weather events. Detailed reports provided.</p>
+      <span class="service-tag">Certified Inspections</span>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon-wrap">
+        <div class="service-icon">⛈️</div>
+      </div>
+      <h3 class="service-name">Storm Damage Restoration</h3>
+      <p class="service-desc">Emergency response for roofs damaged by wind, hail, rain, or fallen debris. We work quickly to assess damage and restore your roof's integrity, helping with insurance claims as needed.</p>
+      <span class="service-tag">24/7 Emergency Service</span>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon-wrap">
+        <div class="service-icon">🏢</div>
+      </div>
+      <h3 class="service-name">Commercial Roofing</h3>
+      <p class="service-desc">Specialized commercial roofing services including flat roof systems, TPO, EPDM, and modified bitumen. We minimize business disruption while delivering top-tier results for commercial properties.</p>
+      <span class="service-tag">Flat &amp; Low-Slope Systems</span>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon-wrap">
+        <div class="service-icon">🛡️</div>
+      </div>
+      <h3 class="service-name">Gutters &amp; Maintenance</h3>
+      <p class="service-desc">Complete gutter installation, cleaning, and repair services to protect your roofing system. Regular maintenance programs to extend the life of your roof and prevent costly future damage.</p>
+      <span class="service-tag">Year-Round Protection</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery">
+  <div class="gallery-header">
+    <span class="section-label">Our Portfolio</span>
+    <h2 class="section-title">Project Showcase</h2>
+    <p class="section-desc">Every project we complete reflects our commitment to quality craftsmanship and lasting results. Explore our recent roofing work across the region.</p>
+  </div>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-item">
+      <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1e2d4a 0%, #2c3a52 100%);">
+        <div class="gallery-roof-shape"></div>
+        <div class="gallery-placeholder-label">Residential Roof<br>Installation</div>
+      </div>
+      <div class="gallery-caption">
+        <h4>Asphalt Shingle Replacement</h4>
+        <p>Full residential tear-off &amp; installation</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2a2018 0%, #3a2e20 100%);">
+        <div class="gallery-roof-shape" style="opacity:0.9;"></div>
+        <div class="gallery-placeholder-label">Metal Roofing<br>Project</div>
+      </div>
+      <div class="gallery-caption">
+        <h4>Standing Seam Metal Roof</h4>
+        <p>Premium metal roofing system</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1a2a1e 0%, #253528 100%);">
+        <div class="gallery-roof-shape" style="opacity:0.85;"></div>
+        <div class="gallery-placeholder-label">Commercial Flat<br>Roof System</div>
+      </div>
+      <div class="gallery-caption">
+        <h4>TPO Flat Roof Installation</h4>
+        <p>Commercial building roof replacement</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <div class="gallery-placeholder" style="background: linear-gradient(135deg, #28201e 0%, #382820 100%);">
+        <div class="gallery-roof-shape" style="opacity:0.9;"></div>
+        <div class="gallery-placeholder-label">Storm Damage<br>Restoration</div>
+      </div>
+      <div class="gallery-caption">
+        <h4>Emergency Storm Repair</h4>
+        <p>Wind &amp; hail damage restoration</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1e2038 0%, #282a48 100%);">
+        <div class="gallery-roof-shape" style="opacity:0.85;"></div>
+        <div class="gallery-placeholder-label">Gutter System<br>Installation</div>
+      </div>
+      <div class="gallery-caption">
+        <h4>Seamless Gutter System</h4>
+        <p>Custom gutter installation &amp; downspouts</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <div class="gallery-placeholder" style="background: linear-gradient(135deg, #201e2a 0%, #2e2838 100%);">
+        <div class="gallery-roof-shape" style="opacity:0.9;"></div>
+        <div class="gallery-placeholder-label">Roof Inspection<br>&amp; Assessment</div>
+      </div>
+      <div class="gallery-caption">
+        <h4>Comprehensive Roof Inspection</h4>
+        <p>Detailed assessment &amp; documentation</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== HOURS ===== -->
+<section id="hours">
+  <div class="hours-inner">
+
+    <div class="hours-content">
+      <span class="section-label">When We're Open</span>
+      <div class="section-divider"></div>
+      <h2 class="section-title">Business Hours</h2>
+      <p class="section-desc">We're available throughout the week to assist with your roofing needs — from free estimates to urgent repairs. Emergency services are available outside regular hours.</p>
+
+      <div class="hours-highlights">
+        <div class="hours-highlight-item">
+          <div class="hi-dot green"></div>
+          <div class="hi-text"><strong>Free Estimates Available</strong><br>Call us to schedule your no-obligation estimate during business hours.</div>
+        </div>
+        <div class="hours-highlight-item">
+          <div class="hi-dot"></div>
+          <div class="hi-text"><strong>Emergency Services</strong><br>Storm damage? Don't wait. Call us anytime for urgent roofing emergencies.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hours-table-wrap">
+      <div class="hours-table-title">&#9201; Weekly Schedule</div>
+
+      <div class="hours-row">
+        <span class="hours-day">Monday <span class="today-badge">Open</span></span>
+        <span class="hours-time">7:00 AM – 6:00 PM</span>
+      </div>
+      <div class="hours-row">
+        <span class="hours-day">Tuesday</span>
+        <span class="hours-time">7:00 AM – 6:00 PM</span>
+      </div>
+      <div class="hours-row">
+        <span class="hours-day">Wednesday</span>
+        <span class="hours-time">7:00 AM – 6:00 PM</span>
+      </div>
+      <div class="hours-row">
+        <span class="hours-day">Thursday</span>
+        <span class="hours-time">7:00 AM – 6:00 PM</span>
+      </div>
+      <div class="hours-row">
+        <span class="hours-day">Friday</span>
+        <span class="hours-time">7:00 AM – 6:00 PM</span>
+      </div>
+      <div class="hours-row">
+        <span class="hours-day">Saturday</span>
+        <span class="hours-time">8:00 AM – 4:00 PM</span>
+      </div>
+      <div class="hours-row">
+        <span class="hours-day">Sunday</span>
+        <span class="hours-time closed">By Appointment</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="contact-inner">
+
+    <div class="contact-header">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title">Contact Heritage Roofing</h2>
+      <p class="section-desc">Ready to get started? Reach out to our team for a free estimate or to discuss your roofing project.</p>
+    </div>
+
+    <div class="contact-cards">
+
+      <div class="contact-card">
+        <div class="contact-card-icon">&#9742;</div>
+        <div class="contact-card-title">Phone</div>
+        <div class="contact-card-info">(551) 360-8727<br><span style="font-size:13px; opacity:0.65;">Tap to call instantly</span></div>
+        <a href="tel:+15513608727" class="btn-contact-primary">&#9742; Call Now</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-card-icon">&#128205;</div>
+        <div class="contact-card-title">Location</div>
+        <div class="contact-card-info">66 Garden Dr<br>Bridgeport, CT 06606<br>USA</div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Heritage%20Roofing%20Company%20Passaic%20NJ%2066%20Garden%20Dr%2C%20Bridgeport%2C%20CT%2006606%2C%20USA" target="_blank" class="btn-contact-secondary">Get Directions</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-card-icon">&#11088;</div>
+        <div class="contact-card-title">Rating</div>
+        <div class="contact-card-info">
+          <div style="display:flex; justify-content:center; gap:4px; margin-bottom:8px;">
+            <span style="color:var(--gold-light); font-size:22px;">★★★★★</span>
+          </div>
+          5.0 / 5.0 Stars<br><span style="font-size:13px; opacity:0.65;">Based on customer reviews</span>
+        </div>
+        <a href="tel:+15513608727" class="btn-contact-secondary">Leave a Review</a>
+      </div>
+
+    </div>
+
+    <div class="contact-trust">
+      <div class="trust-item">
+        <span class="trust-icon">🛡️</span>
+        <span>Licensed &amp; Insured</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">📋</span>
+        <span>Free Estimates</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">⚡</span>
+        <span>Fast Response Time</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">✅</span>
+        <span>Satisfaction Guaranteed</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo" onclick="document.getElementById('hero').scrollIntoView({behavior:'smooth'}); return false;">
+          <div class="nav-logo-icon">
+            <div class="logo-emblem"></div>
+            <div class="logo-text">
+              <span class="logo-name">Heritage Roofing Company</span>
+              <span class="logo-sub">Passaic, NJ &mdash; Roofing Contractors</span>
+            </div>
+          </div>
+        </a>
+        <p class="footer-tagline">
+          Providing expert roofing solutions with integrity and craftsmanship. Your roof is our reputation — and we take both seriously.
+        </p>
+        <div class="footer-social">
+          <a href="tel:+15513608727" class="social-btn" title="Call Us">&#9742;</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Heritage%20Roofing%20Company%20Passaic%20NJ%2066%20Garden%20Dr%2C%20Bridgeport%2C%20CT%2006606%2C%20USA" target="_blank" class="social-btn" title="Directions">&#9873;</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="#about" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'}); return false;">About Us</a></li>
+          <li><a href="#services" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'}); return false;">Our Services</a></li>
+          <li><a href="#gallery" onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'}); return false;">Project Gallery</a></li>
+          <li><a href="#hours" onclick="document.getElementById('hours').scrollIntoView({behavior:'smooth'}); return false;">Business Hours</a></li>
+          <li><a href="#contact" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'}); return false;">Contact Us</a></li>
+          <li><a href="tel:+15513608727">Call for Free Estimate</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Contact Info</div>
+        <div class="footer-contact-item">
+          <span class="fci-label">Address</span>
+          <span class="fci-value">66 Garden Dr,<br>Bridgeport, CT 06606, USA</span>
+        </div>
+        <div class="footer-contact-item">
+          <span class="fci-label">Phone</span>
+          <span class="fci-value"><a href="tel:+15513608727">(551) 360-8727</a></span>
+        </div>
+        <div class="footer-contact-item">
+          <span class="fci-label">Rating</span>
+          <span class="fci-value" style="color:var(--gold);">★★★★★ 5.0 / 5.0</span>
+        </div>
+        <div class="footer-contact-item">
+          <span class="fci-label">Map</span>
+          <span class="fci-value"><a href="https://www.google.com/maps/search/?api=1&query=Heritage%20Roofing%20Company%20Passaic%20NJ%2066%20Garden%20Dr%2C%20Bridgeport%2C%20CT%2006606%2C%20USA" target="_blank">Get Directions &rarr;</a></span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2024 <span>Heritage Roofing Company Passaic NJ</span>. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="tel:+15513608727">Privacy Policy</a>
+        <a href="tel:+15513608727">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){document.addEventListener('click',function(e){
+  var el=e.target.closest('a'); if(!el)return;
+  var href=el.getAttribute('href');
+  if(href&&href.startsWith('#')&&href.length>1){
+    e.preventDefault();
+    var t=document.getElementById(href.slice(1));
+    if(t)t.scrollIntoView({behavior:'smooth'});
+  }
+},true);})();
+</script>
+</body>
+</html>
